@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "zotero-csl-visual-editor@openai.com": {
+      "updates": [
+        {
+          "version": "0.2.1",
+          "update_link": "https://github.com/RavenHogWarts/Zotero_CSL_Visual_Editor_Release/releases/download/v0.2.1/zotero-csl-visual-editor.xpi",
+          "update_hash": "sha512:e320bb5c296ea0118a94d2aea1a986cf61ed7373269d488449f335420828d34c8eec8bb4008ac9821ff143d52da774ba2419d3d0e5859449f7feef02b16d2ec6",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "7.0",
+              "strict_max_version": "9.0.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

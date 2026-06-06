@@ -1,0 +1,3 @@
+04105e41dfb8719e0cbeea8c0bc2f146883543b28165d5c22fee0f294496e9bd  zotero-csl-visual-editor.xpi
+a61e799cc295d1fd4c20b300c447eb5f2a9fc8965c69324aca37aba226607fa3  update-beta.json
+a61e799cc295d1fd4c20b300c447eb5f2a9fc8965c69324aca37aba226607fa3  update.json
