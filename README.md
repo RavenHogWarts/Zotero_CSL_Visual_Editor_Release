@@ -1,2 +1,3 @@
 # Zotero_CSL_Visual_Editor_Release
-Zotero CSL Visual Editor 发布仓库
+
+Chinese-first visual CSL editor for Zotero · 公众号@二宝学长
