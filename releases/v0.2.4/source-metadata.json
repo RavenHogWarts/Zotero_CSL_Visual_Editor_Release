@@ -1,0 +1,13 @@
+{
+  "tag": "v0.2.4",
+  "sourceRepository": "RavenHogWarts/Zotero_CSL_Visual_Editor",
+  "sourceCommit": "395426eaac2ad45da41c1546670f02ee3b53d8e8",
+  "generatedAt": "2026-06-09T05:15:02.790Z",
+  "files": [
+    "SHA256SUMS.txt",
+    "SHA512SUMS.txt",
+    "update-beta.json",
+    "update.json",
+    "zotero-csl-visual-editor.xpi"
+  ]
+}
